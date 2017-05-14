@@ -3,7 +3,7 @@ Easy theme selection/styling: https://github.com/dunovank/jupyter-themes
 
 # Unittests
 
-Run unittests without leaving Jupyter:
+Write and run unittests without leaving Jupyter:
 
 ```python
 import unittest
