@@ -7,3 +7,5 @@ Notes to be moved somewhere later
 [[Windows]]
 
 [[Ubuntu]]
+
+[[AWS]]
