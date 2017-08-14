@@ -1,7 +1,13 @@
-# Themes
+# Customisation & Add-ons
+## Themes
 Easy theme selection/styling: https://github.com/dunovank/jupyter-themes
 
-# Unittests
+## Hide Code
+for producing polished reports/slides
+https://github.com/kirbs-/hide_code
+
+# Python general
+## Unittests
 
 Write and run unittests without leaving Jupyter:
 
