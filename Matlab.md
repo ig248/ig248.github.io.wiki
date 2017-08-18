@@ -14,7 +14,7 @@ ans =
 ```
 
 ```
->> getenv('NUMBER_OF_PROCESSORS')
+>> str2num(getenv('NUMBER_OF_PROCESSORS'))
 
 ans =
 
