@@ -6,7 +6,7 @@ Easy theme selection/styling: https://github.com/dunovank/jupyter-themes
 for producing polished reports/slides
 https://github.com/kirbs-/hide_code
 
-# Python general
+# Testing and Profiling
 ## Unittests
 
 Write and run unittests without leaving Jupyter:
@@ -26,3 +26,23 @@ Or, to run tests from outside files, simply run
 ```
 !nosetests
 ```
+
+## Performance Profiling
+### Timing
+`%%time` for single execution, `%%timeit` for multiple
+
+### Profiling
+#### Functino profiling
+`%prun`, `%%prun`
+
+#### Line profiling
+```
+%load_ext line_profiler
+%lprun -f module.class.function_to_profile code_using_function_to_profile()
+```
+
+#### Memory profiling overall
+`%memit` - usage as in `%timeit`
+
+#### Memory profiling by line
+`%mprun` - usage as in `%lprun`
