@@ -36,7 +36,7 @@ Or, to run tests from outside files, simply run
 pip install line-profiler
 ```
 
-#### Functino profiling
+#### Function profiling
 `%prun`, `%%prun`
 
 #### Line profiling
