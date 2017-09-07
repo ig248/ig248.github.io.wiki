@@ -32,6 +32,10 @@ Or, to run tests from outside files, simply run
 `%%time` for single execution, `%%timeit` for multiple
 
 ### Profiling
+```
+pip install line-profiler
+```
+
 #### Functino profiling
 `%prun`, `%%prun`
 
@@ -40,7 +44,10 @@ Or, to run tests from outside files, simply run
 %load_ext line_profiler
 %lprun -f module.class.function_to_profile code_using_function_to_profile()
 ```
-
+### Memory
+```
+pip install memory_profiler
+```
 #### Memory profiling overall
 `%memit` - usage as in `%timeit`
 
