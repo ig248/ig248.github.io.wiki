@@ -1,3 +1,6 @@
+## Tabs
+[[https://github.com/ig248/ig248.github.io/blob/wiki_files/images/terminal_tabs.png]]
+
 ## Custom command-line prompt
 Edit `.bashrc` to include visual information about current git branch state: https://gist.github.com/ig248/a25ec291afa27d74ad70f06b5a117e40
 
