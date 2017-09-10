@@ -2,7 +2,7 @@
 
 My favourite tools that make life easier
 
-## Console emulator: http://cmder.net/
+## Console emulator: [Cmder](http://cmder.net/)
 
 ### Customising cmder prompt
 cmder evaluates a `lua` script to generate the command line prompt, similar to `.bashrc` on Linux.
