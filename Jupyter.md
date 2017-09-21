@@ -53,3 +53,11 @@ pip install memory_profiler
 
 #### Memory profiling by line
 `%mprun` - usage as in `%lprun`
+
+# Other Magics
+## Auto-reload modules
+Should work for modules being edited externally
+```
+%load_ext autoreload
+%autoreload 2
+```
