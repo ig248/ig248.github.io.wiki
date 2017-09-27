@@ -61,3 +61,9 @@ Should work for modules being edited externally
 %load_ext autoreload
 %autoreload 2
 ```
+
+# Export and Convert
+Auto-generate reports etc. from command line:
+```
+jupyter nbconvert --to hide_code_html --execute Dashboard_Notebook.ipynb
+```
