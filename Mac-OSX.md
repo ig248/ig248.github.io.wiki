@@ -4,6 +4,15 @@ https://brew.sh/
 
 ## Coreutils etc
 https://www.topbug.net/blog/2013/04/14/install-and-use-gnu-command-line-tools-in-mac-os-x/
+### Git autocomplete
+https://github.com/bobthecow/git-flow-completion/wiki/Install-Bash-git-completion
+
+add to `~/.bashrc` and `~/.bash_profile`
+```
+if [ -f $(brew --prefix)/etc/bash_completion ]; then
+  . $(brew --prefix)/etc/bash_completion
+fi
+```
 
 ## Conda
 https://conda.io/docs/user-guide/install/macos.html
