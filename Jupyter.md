@@ -61,6 +61,11 @@ Should work for modules being edited externally
 %load_ext autoreload
 %autoreload 2
 ```
+A more convenient option is to add these lines to your IPython config file, in `~/.ipython/profile_default/ipython_config.py`:
+```
+c.InteractiveShellApp.extensions = ['autoreload']     
+c.InteractiveShellApp.exec_lines = ['%autoreload 2']
+```
 
 # Export and Convert
 Auto-generate reports etc. from command line:
