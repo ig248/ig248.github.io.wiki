@@ -1,9 +1,12 @@
 # Setup
+Turning iOS into a Python/Data Science environment.
+
 ## Homebrew
 https://brew.sh/
 
 ## Coreutils etc
 https://www.topbug.net/blog/2013/04/14/install-and-use-gnu-command-line-tools-in-mac-os-x/
+
 ### Git autocomplete
 https://github.com/bobthecow/git-flow-completion/wiki/Install-Bash-git-completion
 
@@ -20,3 +23,6 @@ https://conda.io/docs/user-guide/install/macos.html
 
 ## iTerm
 https://www.iterm2.com/
+
+## Window manager
+https://www.spectacleapp.com/
