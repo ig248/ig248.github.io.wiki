@@ -1,6 +1,9 @@
 # Setup
 Turning iOS into a Python/Data Science environment.
 
+## iTerm
+https://www.iterm2.com/
+
 ## Homebrew
 https://brew.sh/
 
@@ -18,11 +21,16 @@ if [ -f $(brew --prefix)/etc/bash_completion ]; then
 fi
 ```
 
+## BFG Repo-Cleaner
+https://rtyley.github.io/bfg-repo-cleaner/
+
+```
+brew cask install java
+brew instgall bfg
+```
+
 ## Conda
 https://conda.io/docs/user-guide/install/macos.html
-
-## iTerm
-https://www.iterm2.com/
 
 ## Window manager
 https://www.spectacleapp.com/
