@@ -29,8 +29,65 @@ brew cask install java
 brew instgall bfg
 ```
 
-## Conda
-https://conda.io/docs/user-guide/install/macos.html
+## Pyenv + Conda
+Best way I found to use both `pyenv` and `conda`"
+
+1. Install `pyenv`
+```
+brew install pyenv
+```
+
+2. Add following to `.bashrc`/`.bash_profile`:
+
+```bash
+# Pyenv
+export PYENV_ROOT="$HOME/.pyenv"
+export PATH="$PYENV_ROOT/bin:$PATH"
+if command -v pyenv 1>/dev/null 2>&1; then
+    eval "$(pyenv init -)"
+fi
+source ~/pyenv_completions.sh . # for auto-completion
+```
+
+3. Set up auto-completion (and source from `.bashrc`):
+
+```bash
+# ~/pyenv_completions.sh
+# defines pyenv completes
+
+_pyenv() {
+  COMPREPLY=()
+  local word="${COMP_WORDS[COMP_CWORD]}"
+
+  if [ "$COMP_CWORD" -eq 1 ]; then
+    COMPREPLY=( $(compgen -W "$(pyenv commands)" -- "$word") )
+  else
+    local words=("${COMP_WORDS[@]}")
+    unset words[0]
+    unset words[$COMP_CWORD]
+    local completions=$(pyenv completions "${words[@]}")
+    COMPREPLY=( $(compgen -W "$completions" -- "$word") )
+  fi
+}
+
+complete -F _pyenv pyenv
+```
+
+4. Set up `conda` as default environment:
+
+```
+pyenv install miniconda3-latest
+pyenv global miniconda3-latest
+```
+
+Now, you can install the usual conda stuff:
+
+```
+conda install anaconda
+conda install keras
+```
+
+etc.
 
 ## Window manager
 https://www.spectacleapp.com/
