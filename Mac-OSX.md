@@ -35,6 +35,7 @@ Best way I found to use both `pyenv` and `conda`"
 1. Install `pyenv`
 ```
 brew install pyenv
+brew install pyenv-virtualenv
 ```
 
 2. Add following to `.bashrc`/`.bash_profile`:
