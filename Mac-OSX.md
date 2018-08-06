@@ -32,6 +32,8 @@ brew instgall bfg
 ## Pyenv + Conda
 Best way I found to use both `pyenv` and `conda`"
 
+> Make sure to re-start shell after changing `.bashrc`/`.bash_profile`
+
 1. Install `pyenv`
 ```
 brew install pyenv
