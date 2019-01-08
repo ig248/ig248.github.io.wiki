@@ -28,3 +28,8 @@ echo -n -e "\001\e[${ansi}m\002[$branch]""\001\e[0m\002"
 ```
 
 At this point, after a very long time spent searching for a solution, I don't even care why it works exactly.
+
+## YES to detect all sensors :dancer:
+```
+sudo "${BASH}" -c "yes 'yes' | sensors-detect"
+```
