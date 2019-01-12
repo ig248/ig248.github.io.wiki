@@ -1,3 +1,39 @@
+## Bootstrapping Python
+### When you inevitably mess up system python
+```
+sudo python -m pip uninstall pip && sudo apt install python-pip --reinstall
+sudo python3 -m pip uninstall pip && sudo apt install python3-pip --reinstall
+```
+
+### Install pyenv
+Install the [Prerequisites](https://github.com/pyenv/pyenv/wiki/Common-build-problems#build-failed-error-the-python-zlib-extension-was-not-compiled-missing-the-zlib):
+```
+sudo apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
+libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
+xz-utils tk-dev libffi-dev liblzma-dev python-openssl
+```
+
+Use the [Stand-alone installer](https://github.com/pyenv/pyenv-installer):
+```
+curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
+```
+
+and add these lines to `.bashrc`:
+```
+export PATH="~/.pyenv/bin:$PATH"
+eval "$(pyenv init -)"
+eval "$(pyenv virtualenv-init -)"
+```
+
+### Now install pipenv
+Keep system python as default to install pipenv:
+```
+pyenv global system
+sudo pip install pipenv
+```
+
+Now `pipenv` should work as expected when you are inside a pyenv-virtualenv environment.
+
 ## Multiple terminals in tabs
 [[https://github.com/ig248/ig248.github.io/blob/wiki_files/images/terminal_tabs.png]]
 
@@ -11,6 +47,8 @@ See 'Terminal > Edit > Preferences > Shortcuts'!
 |`Shift`+`Ctrl`+`T`| New Terminal in New Tab|
 |`Shift`+`Ctrl`+`W`| Close Terminal|
 |`Alt`+`3`|Switch to Tab 3|
+
+Or better still, use `terminator`!
 
 ## Custom command-line prompt
 Edit `.bashrc` to include visual information about current git branch state: https://gist.github.com/ig248/a25ec291afa27d74ad70f06b5a117e40
