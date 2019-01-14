@@ -34,6 +34,16 @@ sudo pip install pipenv
 
 Now `pipenv` should work as expected when you are inside a pyenv-virtualenv environment.
 
+## Git credentials
+Use `libsecret`:
+```
+sudo apt-get install libsecret-1-0 libsecret-1-dev
+cd /usr/share/doc/git/contrib/credential/libsecret
+sudo make
+
+git config --global credential.helper /usr/share/doc/git/contrib/credential/libsecret/git-credential-libsecret
+```
+
 ## Multiple terminals in tabs
 [[https://github.com/ig248/ig248.github.io/blob/wiki_files/images/terminal_tabs.png]]
 
