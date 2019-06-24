@@ -45,6 +45,11 @@ git config --global credential.helper /usr/share/doc/git/contrib/credential/libs
 ```
 
 ## Multiple terminals in tabs
+### Terminator
+A better terminal emulator - if you used iTerm on Mac, you'll also like this.
+https://gnometerminator.blogspot.com/p/introduction.html
+
+### Built-in terminal
 [[https://github.com/ig248/ig248.github.io/blob/wiki_files/images/terminal_tabs.png]]
 
 I can't believe it took me so long to notice this! The one thing I missed compared to [Cmder](cmder.net)
