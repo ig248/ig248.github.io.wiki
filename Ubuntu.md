@@ -81,3 +81,8 @@ At this point, after a very long time spent searching for a solution, I don't ev
 ```
 sudo "${BASH}" -c "yes 'yes' | sensors-detect"
 ```
+
+
+## IDEs etc.
+### Nano
+syntax highlighting: https://github.com/scopatz/nanorc
