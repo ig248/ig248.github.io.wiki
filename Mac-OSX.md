@@ -94,3 +94,7 @@ etc.
 
 ## Window manager
 https://www.spectacleapp.com/
+
+## IDEs etc.
+### Nano syntax highlighting
+https://github.com/scopatz/nanorc
