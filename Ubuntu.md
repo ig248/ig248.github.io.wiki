@@ -15,7 +15,7 @@ xz-utils tk-dev libffi-dev liblzma-dev python-openssl
 
 Use the [Stand-alone installer](https://github.com/pyenv/pyenv-installer):
 ```
-curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
+curl https://pyenv.run | bash
 ```
 
 and add these lines to `.bashrc`:
