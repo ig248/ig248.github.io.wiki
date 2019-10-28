@@ -34,6 +34,10 @@ sudo pip install pipenv
 
 Now `pipenv` should work as expected when you are inside a pyenv-virtualenv environment.
 
+### And poetry
+```
+curl -sSL https://raw.githubusercontent.com/sdispater/poetry/master/get-poetry.py | python3
+```
 ## Git credentials
 Use `libsecret`:
 ```
