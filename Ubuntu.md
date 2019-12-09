@@ -38,6 +38,12 @@ Now `pipenv` should work as expected when you are inside a pyenv-virtualenv envi
 ```
 curl -sSL https://raw.githubusercontent.com/sdispater/poetry/master/get-poetry.py | python3
 ```
+
+### Installing python versions with shared libs
+```
+CONFIGURE_OPTS="--enable-shared OPT=\"-fPIC\"" pyenv install 3.7.4
+```
+
 ## Git credentials
 Use `libsecret`:
 ```
