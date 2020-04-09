@@ -101,3 +101,42 @@ sudo "${BASH}" -c "yes 'yes' | sensors-detect"
 ## IDEs etc.
 ### Nano
 syntax highlighting: https://github.com/scopatz/nanorc
+
+## Customized mouse buttons
+> Inspired by [this](https://gist.github.com/Cabalbl4/c545469b93db862fb0ec693d6add9502) and [this](https://github.com/Brian-Lam/Logitech-MX-Master-Key-Mapper-Linux/blob/master/.xbindkeysrc)
+
+In this example, we set the vertical scroll wheel on an MX Master mouse to control volume.
+
+First, create a custom button mapping for the specific device(s). This is needed to differentiate
+the vertical scrollwheel from other input devices, such as horizontal swipe on the touchpad.
+
+```
+$ cd /usr/share/X11/xorg.conf.d
+$ sudo nano 50-mxmaster.conf
+```
+
+Now, insert the following in the new `.conf` file:
+```
+Section "InputClass"
+        Identifier  "MX Master Mouse"
+        MatchProduct "MX Master"
+        MatchIsPointer "on"
+        Option "ButtonMapping" "1 2 3 4 5 16 17"
+EndSection
+```
+> **NB** the device name appears different depending on whether RF or Bluetooth connection is used. `MatchProduct` matches any name that contains the string. Different patterns can be provided separated by `|`
+
+This maps vertical scoll (default buttons 6/7) to unused buttons 16/17.
+
+Next, create cusom key bindings for `xbindkeys` (install with `sudo apt-get install -y xbindkeys` if missing):
+```
+# thumb wheel up => volume up
+"xdotool key XF86AudioRaiseVolume"
+   b:16                                   
+                                        
+# thumb wheel down => volume down       
+"xdotool key XF86AudioLowerVolume"      
+   b:17       
+```
+
+Finally, restart the session to apply changes.
