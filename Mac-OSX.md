@@ -99,6 +99,8 @@ etc.
 ## Window manager
 https://www.spectacleapp.com/ (no longer maintained)
 https://github.com/rxhanson/Rectangle (open source replacement for Spectacle)
+### Configure shortcuts for built-in split view
+https://apple.stackexchange.com/questions/309708/shortcuts-of-split-view
 
 ## IDEs etc.
 ### Nano syntax highlighting
