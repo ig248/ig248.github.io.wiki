@@ -30,7 +30,7 @@ https://rtyley.github.io/bfg-repo-cleaner/
 
 ```
 brew cask install java
-brew instgall bfg
+brew install bfg
 ```
 
 ## Pyenv + Conda
