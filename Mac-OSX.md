@@ -1,5 +1,5 @@
 # Setup
-Turning iOS into a Python/Data Science environment.
+Personal notes on turning iOS into a Python/Data Science environment. TLDR: get Ubuntu.
 
 ## iTerm
 https://www.iterm2.com/
