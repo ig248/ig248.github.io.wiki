@@ -93,7 +93,8 @@ conda install keras
 etc.
 
 ## Window manager
-https://www.spectacleapp.com/
+https://www.spectacleapp.com/ (no longer maintained)
+https://github.com/rxhanson/Rectangle (open source replacement for Spectacle)
 
 ## IDEs etc.
 ### Nano syntax highlighting
